@@ -1,19 +1,16 @@
 # Amazon Home Page Clone
 
-![Amazon Clone Screenshot](https://i.ytimg.com/vi/nGhKIC_7Mkk/maxresdefault.jpg)
-*(Note: Replace this image link with your own local screenshot `screenshot.png` when you push to GitHub!)*
-
-## 📖 What is this project about?
+## What is this project about?
 This project is a visual clone of the famous Amazon.com homepage. It perfectly replicates the top navigation bar, the hero section [the big banner image in the middle], the shopping item boxes, and the bottom footer. This project helps in understanding how big tech websites structure their front-end layouts.
 
-## 💻 Programming Languages Used
+## Programming Languages Used
 1. **HTML (HyperText Markup Language)**
 2. **CSS (Cascading Style Sheets)**
 
-## 🎯 Objective of this Project
+## Objective of this Project
 The main goal of this project is to build a real-world, industry-grade layout using basic web building blocks. By completing this, the objective was to master **Flexbox** [a CSS layout model to easily align items in rows or columns] and learn how to manage spacing, borders, colors, and font styling perfectly. 
 
-## 🌟 Website Features & How I Built Them
+## Website Features & How I Built Them
 
 Here is a breakdown of every cool feature on the website and the exact code I used to make it happen:
 
